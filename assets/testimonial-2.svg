@@ -1,0 +1,31 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C9975A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#A87B40;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Circle background -->
+  <circle cx="100" cy="100" r="100" fill="url(#grad2)"/>
+
+  <!-- Hair -->
+  <path d="M 65 65 Q 65 35 100 35 Q 135 35 135 65 Q 135 75 130 75 Q 100 85 70 75 Q 65 75 65 65" fill="#6B5940"/>
+
+  <!-- Head -->
+  <circle cx="100" cy="100" r="50" fill="#F0D5B8"/>
+
+  <!-- Eyes -->
+  <circle cx="85" cy="90" r="4" fill="#1a3a52"/>
+  <circle cx="115" cy="90" r="4" fill="#1a3a52"/>
+
+  <!-- Eyebrows -->
+  <path d="M 78 82 Q 85 80 92 82" stroke="#6B5940" stroke-width="1.5" fill="none"/>
+  <path d="M 108 82 Q 115 80 122 82" stroke="#6B5940" stroke-width="1.5" fill="none"/>
+
+  <!-- Smile (warm) -->
+  <path d="M 82 108 Q 100 120 118 108" stroke="#8B6F47" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Initials -->
+  <text x="100" y="150" font-family="'Merriweather', serif" font-size="32" font-weight="700" fill="#1a3a52" text-anchor="middle">KM</text>
+</svg>

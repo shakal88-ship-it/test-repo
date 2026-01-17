@@ -1,0 +1,104 @@
+<svg viewBox="0 0 800 270" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define styles -->
+  <defs>
+    <style>
+      .logo-text {
+        font-family: 'Merriweather', serif;
+        font-size: 48px;
+        font-weight: 700;
+        fill: #1a3a52;
+        letter-spacing: 2px;
+      }
+      .logo-head-outline {
+        stroke: #1a3a52;
+        stroke-width: 2.5;
+        fill: none;
+      }
+      .logo-hair {
+        stroke: #D4A574;
+        stroke-width: 2.5;
+        fill: none;
+      }
+      .logo-point {
+        fill: #D4A574;
+      }
+    </style>
+  </defs>
+
+  <!-- Head outline (profile) -->
+  <g id="head">
+    <!-- Chin -->
+    <path class="logo-head-outline" d="M 140 200 Q 150 220 165 230 Q 175 235 185 235 Q 195 235 205 230 Q 220 220 230 200" />
+
+    <!-- Jaw -->
+    <path class="logo-head-outline" d="M 230 200 L 240 150" />
+
+    <!-- Chin to neck -->
+    <path class="logo-head-outline" d="M 205 235 L 210 255" />
+
+    <!-- Neck -->
+    <path class="logo-head-outline" d="M 210 255 L 215 265" />
+  </g>
+
+  <!-- Face profile -->
+  <g id="face">
+    <!-- Forehead to nose -->
+    <path class="logo-head-outline" d="M 240 150 Q 245 130 240 110 Q 235 95 225 90" />
+
+    <!-- Nose -->
+    <path class="logo-head-outline" d="M 225 90 L 220 110 L 218 125" />
+
+    <!-- Mouth -->
+    <path class="logo-head-outline" d="M 218 155 Q 215 160 210 160" />
+
+    <!-- Chin point -->
+    <path class="logo-head-outline" d="M 210 160 L 205 235" />
+  </g>
+
+  <!-- Eye -->
+  <g id="eye">
+    <path class="logo-head-outline" d="M 235 120 Q 240 115 245 120" />
+  </g>
+
+  <!-- Hair with golden flowing lines -->
+  <g id="hair">
+    <!-- Top flowing curve 1 -->
+    <path class="logo-hair" d="M 220 85 Q 210 70 200 60 Q 190 50 180 50" />
+
+    <!-- Top flowing curve 2 -->
+    <path class="logo-hair" d="M 225 80 Q 215 60 205 45 Q 195 35 185 30" />
+
+    <!-- Side curl 1 -->
+    <path class="logo-hair" d="M 240 95 Q 260 85 275 90" />
+
+    <!-- Side curl 2 -->
+    <path class="logo-hair" d="M 245 110 Q 270 100 290 110" />
+
+    <!-- Back wave -->
+    <path class="logo-hair" d="M 235 150 Q 250 140 265 145" />
+  </g>
+
+  <!-- Access Bars Points (golden dots along head) -->
+  <g id="access-bars-points">
+    <!-- Point 1 - top center -->
+    <circle class="logo-point" cx="225" cy="45" r="4"/>
+
+    <!-- Point 2 - top right -->
+    <circle class="logo-point" cx="250" cy="55" r="4"/>
+
+    <!-- Point 3 - upper forehead -->
+    <circle class="logo-point" cx="240" cy="85" r="4"/>
+
+    <!-- Point 4 - temple area -->
+    <circle class="logo-point" cx="265" cy="95" r="4"/>
+
+    <!-- Point 5 - ear area -->
+    <circle class="logo-point" cx="275" cy="130" r="4"/>
+
+    <!-- Point 6 - side head -->
+    <circle class="logo-point" cx="270" cy="160" r="4"/>
+  </g>
+
+  <!-- Text: ACCESS HARMONY -->
+  <text x="350" y="150" class="logo-text">ACCESS HARMONY</text>
+</svg>
